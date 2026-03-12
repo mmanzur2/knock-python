@@ -1,0 +1,23 @@
+src/knockapi/_compat.py
+  1af9bccf66171636 21
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.1.11",
+  "base_commit_sha": "7b84dc3a4d9279cb6e6a3f625258679d413ccf81",
+  "prompts": {
+    "1af9bccf66171636": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "220036d3-59b1-472e-ada0-6af1fa75d87e",
+        "model": "claude-opus-4-6"
+      },
+      "human_author": "mmanzur2 <maliat.manzur@findheadway.com>",
+      "messages": [],
+      "total_additions": 3,
+      "total_deletions": 1,
+      "accepted_lines": 2,
+      "overriden_lines": 0
+    }
+  }
+}
